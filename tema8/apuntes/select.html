@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Select</title>
+    <script type="module" src="select.js"></script>
+  </head>
+  <body>
+    <!--  
+    Atributos del select:
+    size: especifica cuantas opciones se deben mostrar a la vez(1 por defecto)
+    multiple: permite seleccionar multiples opciones al mismo tiempo
+    disabled: desactiva el menu desplegable
+    required: seleccion obligatoria
+    -->
+    <form action="resgistro.php" method="get">
+      <select name="aficiones" id="aficiones" size="3" multiple>
+        <option value="futbol">Fútbol</option>
+        <option value="musica">Música</option>
+        <option value="lectura">Lectura</option>
+      </select>
+    </form>
+    <button id="mostrar">Mostrar Seleccion</button>  </body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script type="module" src="script.js"></script>
+    <style>
+      .clase1 {
+        width: 500px;
+        height: 100px;
+        border: 1px solid black;
+      }
+
+      .clase2 {
+        width: 180px;
+        height: 500px;
+        border: 2px solid lightcoral;
+      }
+
+      .tabla {
+        border: 1px solid #000;
+        border-collapse: collapse;
+      }
+
+      .ej5 {
+        width: 50px;
+        height: 50px;
+        background-color: lightblue;
+        border: 1px solid lightcoral;
+      }
+
+      .display-inline {
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- EJERCICIO 1 -->
+    <h3>EJERCICIO 1</h3>
+    <ul>
+      <li>1</li>
+      <li>2</li>
+      <li>3</li>
+    </ul>
+    <button onclick="anadir()">Introducir elemento</button>
+
+    <!-- EJERCICIO 2 -->
+    <h3>EJERCICIO 2</h3>
+    <p class="clase1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate,
+      veritatis omnis? Officia perspiciatis excepturi culpa accusamus illo!
+      Eaque sed qui quibusdam quod debitis tempore culpa odio quae, cupiditate
+      laborum quia?
+    </p>
+    <button onclick="generarParrafoNuevo(this)">Generar</button>
+    <button onclick="borrarParrafoViejo()">Borrar viejo</button>
+    <button disabled onclick="BorrarParrafoNuevo(this)">Borrar nuevos</button>
+    <button onclick="sustituirParrafoAntiguo()">Sustituir</button>
+    <br />
+    <!-- EJERCICIO 3 -->
+    <h3>EJERCICIO 3</h3>
+    <button onclick="generarTabla(this)">Generando una tablita</button>
+    <div id="solucion"></div>
+
+    <!-- EJERCICIO 4 -->
+    <h3>EJERCICIO 4</h3>
+    <div id="divlista">
+      <ul></ul>
+    </div>
+    <div>
+      <button onclick="agregarEnlaces()">Agregar</button>
+      <button onclick="borrarEnlaces()">Borrar</button>
+    </div>
+
+    <!-- EJERCICIO 5 -->
+    <h3>EJERCICIO 5</h3>
+    <div class="ej5 display-inline"></div>
+    <div class="ej5"></div>
+    <button onclick="generar(this)">Generar</button>
+    <div class="ej5"></div>
+    <button onclick="comparar(this)" disabled>Compara</button>
+  </body>
+</html>

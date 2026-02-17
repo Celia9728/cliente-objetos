@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script type="module" src="script.js"></script>
+    <style>
+        #div {
+        position: relative;
+        width: 100vw;
+        height: 60vh;
+        border: 1px solid black;
+      }
+
+      #div img {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      #div2{
+        position: absolute;
+        bottom: 10%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Imagenes -->
+    <div id="div">
+      <img src="pexels-pixabay-45201.jpg" alt="foto" width="50px" id="imagen" />
+      <div id="div2">
+        <button onclick="desplazarIzquierda">Izquierda</button>
+        <button onclick="desplazarDerecha">Derecha</button>
+      </div>
+    </div>
+  </body>
+</html>

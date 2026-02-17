@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EJERCICIOS DOM AVANZADOS 1</title>
+    <script type="module" src="script.js"></script>
+    <style>
+      #div1 {
+        position: relative;
+        width: 100vw;
+        height: 30vh;
+        border: 1px solid black;
+      }
+
+      #div1 img {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>EJERCICIO 14</h2>
+    <div id="div1">
+      <img
+        onmouseover="mover()"
+        onmouseleave="parar()"
+        src="9488.png"
+        alt="foto"
+        width="100px"
+        id="imagen"
+      />
+    </div>
+
+    <h2>EJERCICIO 15</h2>
+    <div id="ej15">
+      <meter id="idmeter" value="0" min="0" max="100"></meter>
+      <button onclick="descargar()">Descargar</button>
+      <br>
+      <progress  id="idprogress" value="0"  max="100"></progress>
+      <button onclick="cargar()">Cargar</button>
+    </div>
+  </body>
+</html>

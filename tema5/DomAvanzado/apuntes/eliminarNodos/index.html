@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eliminar nodos</title>
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div id="capa">Div 1</div>
+    <p>Voy a ser destruido</p>
+    <div id="pie">Div 2</div>
+
+    <h1>Eliminar elementos de una lista</h1>
+    <ul>
+      <li>Tarea 1</li>
+      <li>Tarea 2</li>
+      <li>Tarea 3</li>
+    </ul>
+    <button onclick="borrarTarea()">Eliminar tarea</button>
+
+    <h1>Eliminar filas de una tabla</h1>
+    <table border="1px">
+      <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+      </tr>
+
+      <tr>
+        <td>Producto 1</td>
+        <td>10 €</td>
+      </tr>
+      <tr>
+        <td>Producto 2</td>
+        <td>20 €</td>
+      </tr>
+      <tr>
+        <td>Producto 3</td>
+        <td>30 €</td>
+      </tr>
+    </table>
+    <br />
+    <button onclick="eliminarFila()">Eliminar fila</button>
+
+    <h1>Borrar campos de un formulario</h1>
+    <form action="" method="get">
+      <input type="text" name="input1" />
+      <br />
+      <input type="text" name="input2" />
+      <br />
+      <input type="text" name="input3" />
+      <br />
+      <input type="submit" value="Enviar" />
+    </form>
+    <br />
+    <button onclick="eliminarEntrada()">Eliminar entrada</button>
+  </body>
+</html>

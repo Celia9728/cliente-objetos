@@ -1,0 +1,17 @@
+#trimestres {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 25%;
+
+  list-style-type: none;
+}
+
+.temarios {
+  display: none;
+
+  list-style-type: none;
+}
+
+#trimestres:hover > .temarios {
+  display: block;
+}

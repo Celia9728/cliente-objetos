@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios 1 Arbol DOM</title>
+    <script type="module" src="script.js"></script>
+
+    <style>
+      .uno {
+        background-color: lightpink;
+        border: 2px solid black;
+        width: 100%;
+        color: blue;
+      }
+
+      .dos {
+        background-color: rgb(144, 238, 144);
+        border: 5px dotted black;
+        width: 50%;
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>EJERCICIO 1</h2>
+    <a href="https://www.google.com/?hl=es">Google</a>
+    <button onclick="muestraURL()">alert URL</button>
+    <button onclick="cambiarURL()">Cambiar URL</button>
+
+    <h2>EJERCICIO 2</h2>
+  <p>
+    <button onclick="mostrar()">boton 1</button>
+    <button onclick="bordeTamaño()">boton 2</button>
+   <button onclick="posiciones()">boton 3</button></p>
+   <p>
+    <table border="2px" height = 300px width = 300px align="center" id="numero2">
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+    </table>
+</p>
+    <br>
+
+    <h2>EJERCICIO 3</h2>
+    <div id="contador">0</div>
+    <button onclick="sumar()">SUMAR</button>
+    <button onclick="restar()">RESTAR</button>
+
+    <h2>EJERCICIO 4</h2>
+    <img src="galeria/img1.jpeg" alt="" width="100" />
+    <button onclick="avanzar()" id="avanzar">AVANZAR</button>
+    <button onclick="retroceder()" id="retroceder">RETROCEDER</button>
+
+    <h2>EJERCICIO 5</h2>
+    <p class="uno" onclick="cambiarEstilos()" id="parrafoColor">holiiii!</p>
+  </body>
+</html>

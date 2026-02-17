@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apuntes DOM estilos</title>
+    <script type="module" src="estilos.js"></script>
+
+    <style>
+      p {
+        color: black;
+        font-size: 16px;
+        font-weight: normal;
+        background-color: white;
+        padding: 10px;
+        border: 1px solid black;
+      }
+
+      div {
+        width: 500px;
+        height: 100px;
+        background-color: lightgrey;
+        color: black;
+        font-size: 16px;
+        /* text-align: center; */
+        /* padding: 20px; */
+        border: 2px solid #333;
+      }
+
+      .ejemplo {
+        border: 1px solid black;
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <p>Este es un párrafo con estilo original</p>
+    <button onclick="cambiarEstilo()">Cambiar estilo</button>
+
+    <div>Modifica mi estilo!</div>
+    <button onclick="cambiarColorFondo()">Cambiar color Fondo</button>
+    <button onclick="cambiarColorTexto()">Cambiar color del texto</button>
+    <button onclick="cambiarTamanioFuente()">Cambiar tamaño fuente</button>
+
+    <!-- Visibility y display -->
+    <p class="ejemplo">Parrafo 1</p>
+    <p class="ejemplo">Parrafo 2</p>
+    <p class="ejemplo" style="visibility: hidden" id="p3">Parrafo 3</p>
+    <p class="ejemplo">Parrafo 4</p>
+    <button onclick="cambiarVision()">Aparecer/Desaparecer</button>
+
+    <p class="ejemplo">Parrafo 1</p>
+    <p class="ejemplo">Parrafo 2</p>
+    <p class="ejemplo" id="p3_2">Parrafo 3</p>
+    <p class="ejemplo">Parrafo 4</p>
+    <button onclick="cambiarParrafo()">Invisible/Visible</button>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios DOM 3</title>
+    <script type="module" src="script.js"></script>
+
+    <style>
+      p {
+        background-color: rgb(255, 182, 193);
+        border: 2px solid rgb(0, 0, 0);
+        width: 100%;
+        color: rgb(0, 0, 255);
+      }
+
+      div {
+        width: 100px;
+        height: 100px;
+      }
+
+      .ej11 {
+        width: 300px;
+        height: 100px;
+      }
+
+      #div1 {
+        position: relative;
+        /* width: 100vw; */
+        width: 100px;
+        height: 60vh;
+        border: 1px solid black;
+      }
+
+      #div1 img {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      #div2 {
+        position: absolute;
+        bottom: 10%;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>EJERCICIO 9</h2>
+    <p class="uno" onclick="cambiarEstilos(this)" id="parrafoColor">holiiii!</p>
+
+    <h2>EJERCICIO 10</h2>
+    <div
+      style="background-color: lightgreen"
+      onmouseover="cambiarFondo()"
+    ></div>
+    <div style="background-color: violet" onmouseover="cambiarFondo()"></div>
+    <div
+      style="background-color: lightyellow"
+      onmouseover="cambiarFondo()"
+    ></div>
+
+    <h2>EJERCICIO 11</h2>
+    <h4>Apartado a</h4>
+    
+    <div
+      class="ej11"
+      style="background-color: lightcoral"
+      onmouseover="aparecerDivVisibilidad()"
+      onmouseleave="aparecerDivVisibilidad()"
+    >
+      Soy un DIV 1
+    </div>
+    <div
+      class="ej11"
+      style="background-color: lightgreen; visibility: hidden"
+      id="div2"
+    >
+      Soy un DIV 2
+    </div>
+    <div class="ej11" style="background-color: lightskyblue">Soy un DIV 3</div>
+    <hr />
+    <h4>Apartado b</h4>
+    <div
+      class="ej11"
+      style="background-color: lightcoral"
+      onmouseover="desaparecerDivDisplay()"
+      onmouseleave="desaparecerDivDisplay()"
+    >
+      Soy un DIV 1
+    </div>
+    <div
+      class="ej11"
+      style="background-color: lightgreen; display: none"
+      id="div2_2"
+    >
+      Soy un DIV 2
+    </div>
+    <div class="ej11" style="background-color: lightskyblue">Soy un DIV 3</div>
+
+    <hr />
+    <h2>EJERCICIO 12</h2>
+    <div id="div1">
+      <img src="pexels-pixabay-45201.jpg" alt="foto" width="50px" id="imagen" />
+      <div id="div2">
+        <button onclick="desplazarIzquierda()">Izquierda</button>
+        <button onclick="desplazarDerecha()">Derecha</button>
+      </div>
+    </div>
+
+    <hr />
+    <h2>EJERCICIO 13</h2>
+    <p style="visibility: hidden;" id="parrafoSpoiler">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, qui?
+      Quos minima reiciendis repudiandae nisi consectetur inventore sequi ipsam,
+      eum, molestias corrupti quibusdam mollitia atque debitis soluta. Voluptas,
+      dolore explicabo!
+    </p>
+    <button value="mostrar" onclick="spoiler(this)">Mostrar</button>
+  </body>
+</html>

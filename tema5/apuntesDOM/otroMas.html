@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script type="module" src="otroMas.js"></script>
+    <style>
+      .estiloOriginal {
+        color: black;
+        font-size: 16px;
+      }
+
+      .nuevoEstilo {
+        color: red;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Ejemplo modificacion textCOntent</h1>
+    <h2>
+      <em>Este es el titulo original</em>
+      <div>
+        <p>Esto es raro</p>
+      </div>
+    </h2>
+    <button onclick="modificarTitulo()">MOdificar titulo</button>
+
+    <!-- Ejercicio para cambiar la clase -->
+    <p id="parrafo" class="estiloOriginal">
+      Este es el texto con la clase original
+    </p>
+    <button onclick="cambiarClase()">Cambiar estilo</button>
+  </body>
+</html>

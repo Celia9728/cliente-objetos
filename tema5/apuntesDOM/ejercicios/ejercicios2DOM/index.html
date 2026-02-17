@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios 2 Arbol DOM</title>
+    <script type="module" src="script.js"></script>
+    <style>
+      td{
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Ejercicio 6</h2>
+    <button onclick="cambiarColor(this)" value="red">Rojo</button>
+    <button onclick="cambiarColor(this)" value="blue">Azul</button>
+    <button onclick="cambiarColor(this)" value="yellow">Amarillo</button>
+    <button onclick="cambiarColor(this)" value="brown">Marrón</button>
+    <button onclick="cambiarColor(this)" value="purple">Morado</button>
+
+    <h2>Ejercicio 7</h2>
+    <table
+      style="
+        background-color: white;
+        border: 2px solid black;
+        height: 400px;
+        width: 400px;
+      "
+    >
+      <tr>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+      </tr>
+      <tr>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+      </tr>
+      <tr>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+      </tr>
+      <tr>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+        <td onclick="cambiarColorCelda(this)"></td>
+      </tr>
+    </table>
+
+    <h2>Ejercicio 8</h2>
+    <img src="unnamed.webp" alt="sombrita" onmouseover="cambiarFotoEntrar(this)" onmouseout="cambiarFotoSalir(this)" width="100px">
+  </body>
+</html>
